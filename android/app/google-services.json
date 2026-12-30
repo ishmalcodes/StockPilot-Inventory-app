@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "985356286895",
+    "project_id": "nutrojenix-f8ed6",
+    "storage_bucket": "nutrojenix-f8ed6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:985356286895:android:3e1646a949748f515f4d5a",
+        "android_client_info": {
+          "package_name": "com.example.smart_inventory_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB8guL-ayD3NkV39Ut8z_DE552Hp5RwV80"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
